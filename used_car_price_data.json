@@ -2,15 +2,15 @@
   "meta": {
     "source_url": "https://app.bot.or.th/BTWS_STAT/statistics/BOTWEBSTAT.aspx?reportID=1036&language=TH",
     "source_report": "BOT EC_EI_040_S2 ดัชนีราคารถมือสอง",
-    "source_updated": "ปรับปรุงล่าสุด : 31 ต.ค. 2569 14:30",
-    "source_requested": "วันที่เรียกข้อมูล : 27 พ.ย. 2569 11:33",
-    "generated_at": "2026-11-27",
+    "source_updated": "ปรับปรุงล่าสุด : 30 พ.ย. 2569 14:32",
+    "source_requested": "วันที่เรียกข้อมูล : 09 ธ.ค. 2569 08:48",
+    "generated_at": "2026-12-09",
     "coverage_start": "2017-01",
-    "coverage_end": "2026-09",
-    "coverage_label": "ม.ค. 2560 - ก.ย. 2569",
-    "latest_month_label": "ก.ย. 2569",
+    "coverage_end": "2026-10",
+    "coverage_label": "ม.ค. 2560 - ต.ค. 2569",
+    "latest_month_label": "ต.ค. 2569",
     "index_base": "ปี 2564 = 100",
-    "availability_note": " ข้อมูล ต.ค. 2569 ยังไม่เผยแพร่ ณ 27/11/2026; ธปท. กำหนดเผยแพร่วันทำการสุดท้ายของเดือนถัดไป.",
+    "availability_note": "",
     "requested_through": "2026-10",
     "requested_month_label": "ต.ค. 2569",
     "years": [
@@ -44,7 +44,7 @@
       "2568": "#9333ea",
       "2569": "#ea580c"
     },
-    "coverage_caveat": "BOT report ระบุช่วงข้อมูล ม.ค. 2560 - ก.ย. 2569; ชุดใหม่ไม่ครอบคลุมปี 2550-2559 และใช้คนละวิธีกับชุดเดิม"
+    "coverage_caveat": "BOT report ระบุช่วงข้อมูล ม.ค. 2560 - ต.ค. 2569; ชุดใหม่ไม่ครอบคลุมปี 2550-2559 และใช้คนละวิธีกับชุดเดิม"
   },
   "monthly": [
     {
@@ -230,8 +230,8 @@
       "category": "overall",
       "category_th": "ดัชนีรวม",
       "source_series": "ดัชนีราคารถยนต์มือสอง",
-      "value": 94.51,
-      "chg_prev_pct": -3.09,
+      "value": 94.52,
+      "chg_prev_pct": -3.08,
       "chg_yoy_pct": null
     },
     {
@@ -248,7 +248,7 @@
       "category_th": "ดัชนีรวม",
       "source_series": "ดัชนีราคารถยนต์มือสอง",
       "value": 93.69,
-      "chg_prev_pct": -0.87,
+      "chg_prev_pct": -0.88,
       "chg_yoy_pct": null
     },
     {
@@ -349,9 +349,9 @@
       "category": "overall",
       "category_th": "ดัชนีรวม",
       "source_series": "ดัชนีราคารถยนต์มือสอง",
-      "value": 105.53,
-      "chg_prev_pct": -0.54,
-      "chg_yoy_pct": 1.71
+      "value": 105.52,
+      "chg_prev_pct": -0.55,
+      "chg_yoy_pct": 1.7
     },
     {
       "date": "2018-07",
@@ -367,7 +367,7 @@
       "category_th": "ดัชนีรวม",
       "source_series": "ดัชนีราคารถยนต์มือสอง",
       "value": 98.51,
-      "chg_prev_pct": -6.65,
+      "chg_prev_pct": -6.64,
       "chg_yoy_pct": -1.54
     },
     {
@@ -436,7 +436,7 @@
       "source_series": "ดัชนีราคารถยนต์มือสอง",
       "value": 91.11,
       "chg_prev_pct": -2.66,
-      "chg_yoy_pct": -3.6
+      "chg_yoy_pct": -3.61
     },
     {
       "date": "2018-12",
@@ -555,7 +555,7 @@
       "source_series": "ดัชนีราคารถยนต์มือสอง",
       "value": 98.68,
       "chg_prev_pct": -1.58,
-      "chg_yoy_pct": -6.49
+      "chg_yoy_pct": -6.48
     },
     {
       "date": "2019-07",
@@ -587,9 +587,9 @@
       "category": "overall",
       "category_th": "ดัชนีรวม",
       "source_series": "ดัชนีราคารถยนต์มือสอง",
-      "value": 93.83,
-      "chg_prev_pct": -3.09,
-      "chg_yoy_pct": -2.55
+      "value": 93.84,
+      "chg_prev_pct": -3.08,
+      "chg_yoy_pct": -2.54
     },
     {
       "date": "2019-09",
@@ -605,7 +605,7 @@
       "category_th": "ดัชนีรวม",
       "source_series": "ดัชนีราคารถยนต์มือสอง",
       "value": 92.04,
-      "chg_prev_pct": -1.91,
+      "chg_prev_pct": -1.92,
       "chg_yoy_pct": -5.18
     },
     {
@@ -793,7 +793,7 @@
       "source_series": "ดัชนีราคารถยนต์มือสอง",
       "value": 99.08,
       "chg_prev_pct": 1.01,
-      "chg_yoy_pct": 5.6
+      "chg_yoy_pct": 5.58
     },
     {
       "date": "2020-09",
@@ -1607,9 +1607,9 @@
       "category": "overall",
       "category_th": "ดัชนีรวม",
       "source_series": "ดัชนีราคารถยนต์มือสอง",
-      "value": 75.46,
-      "chg_prev_pct": -3.9,
-      "chg_yoy_pct": -14.25
+      "value": 75.45,
+      "chg_prev_pct": -3.91,
+      "chg_yoy_pct": -14.26
     },
     {
       "date": "2024-09",
@@ -1624,9 +1624,9 @@
       "category": "overall",
       "category_th": "ดัชนีรวม",
       "source_series": "ดัชนีราคารถยนต์มือสอง",
-      "value": 71.78,
+      "value": 71.77,
       "chg_prev_pct": -4.88,
-      "chg_yoy_pct": -13.4
+      "chg_yoy_pct": -13.42
     },
     {
       "date": "2024-10",
@@ -1642,7 +1642,7 @@
       "category_th": "ดัชนีรวม",
       "source_series": "ดัชนีราคารถยนต์มือสอง",
       "value": 71.8,
-      "chg_prev_pct": 0.03,
+      "chg_prev_pct": 0.04,
       "chg_yoy_pct": -8.89
     },
     {
@@ -1692,9 +1692,9 @@
       "category": "overall",
       "category_th": "ดัชนีรวม",
       "source_series": "ดัชนีราคารถยนต์มือสอง",
-      "value": 84.48,
-      "chg_prev_pct": 11.08,
-      "chg_yoy_pct": 5.72
+      "value": 84.49,
+      "chg_prev_pct": 11.1,
+      "chg_yoy_pct": 5.73
     },
     {
       "date": "2025-02",
@@ -1710,7 +1710,7 @@
       "category_th": "ดัชนีรวม",
       "source_series": "ดัชนีราคารถยนต์มือสอง",
       "value": 86.57,
-      "chg_prev_pct": 2.47,
+      "chg_prev_pct": 2.46,
       "chg_yoy_pct": 3.44
     },
     {
@@ -1743,9 +1743,9 @@
       "category": "overall",
       "category_th": "ดัชนีรวม",
       "source_series": "ดัชนีราคารถยนต์มือสอง",
-      "value": 86.25,
-      "chg_prev_pct": -3.47,
-      "chg_yoy_pct": 5.31
+      "value": 86.24,
+      "chg_prev_pct": -3.48,
+      "chg_yoy_pct": 5.3
     },
     {
       "date": "2025-05",
@@ -1761,7 +1761,7 @@
       "category_th": "ดัชนีรวม",
       "source_series": "ดัชนีราคารถยนต์มือสอง",
       "value": 86.35,
-      "chg_prev_pct": 0.12,
+      "chg_prev_pct": 0.13,
       "chg_yoy_pct": 4.07
     },
     {
@@ -1813,7 +1813,7 @@
       "source_series": "ดัชนีราคารถยนต์มือสอง",
       "value": 81.11,
       "chg_prev_pct": -2.86,
-      "chg_yoy_pct": 7.49
+      "chg_yoy_pct": 7.5
     },
     {
       "date": "2025-09",
@@ -1830,7 +1830,7 @@
       "source_series": "ดัชนีราคารถยนต์มือสอง",
       "value": 80.74,
       "chg_prev_pct": -0.46,
-      "chg_yoy_pct": 12.48
+      "chg_yoy_pct": 12.5
     },
     {
       "date": "2025-10",
@@ -1898,7 +1898,7 @@
       "source_series": "ดัชนีราคารถยนต์มือสอง",
       "value": 89.62,
       "chg_prev_pct": 9.6,
-      "chg_yoy_pct": 6.08
+      "chg_yoy_pct": 6.07
     },
     {
       "date": "2026-02",
@@ -1949,7 +1949,7 @@
       "source_series": "ดัชนีราคารถยนต์มือสอง",
       "value": 88.29,
       "chg_prev_pct": -8.19,
-      "chg_yoy_pct": 2.37
+      "chg_yoy_pct": 2.38
     },
     {
       "date": "2026-05",
@@ -2037,6 +2037,23 @@
       "chg_yoy_pct": 1.89
     },
     {
+      "date": "2026-10",
+      "year_ce": 2026,
+      "year_be": 2569,
+      "month": 10,
+      "month_th": "ต.ค.",
+      "period_index": 10,
+      "period_label": "ต.ค. 2569",
+      "period_display": "ต.ค. 2569",
+      "provisional": false,
+      "category": "overall",
+      "category_th": "ดัชนีรวม",
+      "source_series": "ดัชนีราคารถยนต์มือสอง",
+      "value": 80.82,
+      "chg_prev_pct": -1.76,
+      "chg_yoy_pct": -0.16
+    },
+    {
       "date": "2017-01",
       "year_ce": 2017,
       "year_be": 2560,
@@ -2049,7 +2066,7 @@
       "category": "passenger",
       "category_th": "รถยนต์นั่งมือสอง",
       "source_series": "ดัชนีราคารถยนต์นั่งมือสอง",
-      "value": 102.59,
+      "value": 102.6,
       "chg_prev_pct": null,
       "chg_yoy_pct": null
     },
@@ -2067,7 +2084,7 @@
       "category_th": "รถยนต์นั่งมือสอง",
       "source_series": "ดัชนีราคารถยนต์นั่งมือสอง",
       "value": 105.24,
-      "chg_prev_pct": 2.58,
+      "chg_prev_pct": 2.57,
       "chg_yoy_pct": null
     },
     {
@@ -2117,8 +2134,8 @@
       "category": "passenger",
       "category_th": "รถยนต์นั่งมือสอง",
       "source_series": "ดัชนีราคารถยนต์นั่งมือสอง",
-      "value": 110.92,
-      "chg_prev_pct": 5.04,
+      "value": 110.93,
+      "chg_prev_pct": 5.05,
       "chg_yoy_pct": null
     },
     {
@@ -2135,7 +2152,7 @@
       "category_th": "รถยนต์นั่งมือสอง",
       "source_series": "ดัชนีราคารถยนต์นั่งมือสอง",
       "value": 106.66,
-      "chg_prev_pct": -3.84,
+      "chg_prev_pct": -3.85,
       "chg_yoy_pct": null
     },
     {
@@ -2168,8 +2185,8 @@
       "category": "passenger",
       "category_th": "รถยนต์นั่งมือสอง",
       "source_series": "ดัชนีราคารถยนต์นั่งมือสอง",
-      "value": 105.14,
-      "chg_prev_pct": 0.87,
+      "value": 105.15,
+      "chg_prev_pct": 0.88,
       "chg_yoy_pct": null
     },
     {
@@ -2186,7 +2203,7 @@
       "category_th": "รถยนต์นั่งมือสอง",
       "source_series": "ดัชนีราคารถยนต์นั่งมือสอง",
       "value": 98.4,
-      "chg_prev_pct": -6.41,
+      "chg_prev_pct": -6.42,
       "chg_yoy_pct": null
     },
     {
@@ -2219,8 +2236,8 @@
       "category": "passenger",
       "category_th": "รถยนต์นั่งมือสอง",
       "source_series": "ดัชนีราคารถยนต์นั่งมือสอง",
-      "value": 95.41,
-      "chg_prev_pct": -4.4,
+      "value": 95.42,
+      "chg_prev_pct": -4.39,
       "chg_yoy_pct": null
     },
     {
@@ -2237,7 +2254,7 @@
       "category_th": "รถยนต์นั่งมือสอง",
       "source_series": "ดัชนีราคารถยนต์นั่งมือสอง",
       "value": 95.27,
-      "chg_prev_pct": -0.15,
+      "chg_prev_pct": -0.16,
       "chg_yoy_pct": null
     },
     {
@@ -2255,7 +2272,7 @@
       "source_series": "ดัชนีราคารถยนต์นั่งมือสอง",
       "value": 109.22,
       "chg_prev_pct": 14.64,
-      "chg_yoy_pct": 6.46
+      "chg_yoy_pct": 6.45
     },
     {
       "date": "2018-02",
@@ -2321,7 +2338,7 @@
       "category": "passenger",
       "category_th": "รถยนต์นั่งมือสอง",
       "source_series": "ดัชนีราคารถยนต์นั่งมือสอง",
-      "value": 109.0,
+      "value": 109.01,
       "chg_prev_pct": -0.27,
       "chg_yoy_pct": -1.73
     },
@@ -2338,9 +2355,9 @@
       "category": "passenger",
       "category_th": "รถยนต์นั่งมือสอง",
       "source_series": "ดัชนีราคารถยนต์นั่งมือสอง",
-      "value": 106.2,
-      "chg_prev_pct": -2.57,
-      "chg_yoy_pct": -0.43
+      "value": 106.18,
+      "chg_prev_pct": -2.6,
+      "chg_yoy_pct": -0.45
     },
     {
       "date": "2018-07",
@@ -2356,7 +2373,7 @@
       "category_th": "รถยนต์นั่งมือสอง",
       "source_series": "ดัชนีราคารถยนต์นั่งมือสอง",
       "value": 101.71,
-      "chg_prev_pct": -4.23,
+      "chg_prev_pct": -4.21,
       "chg_yoy_pct": -2.42
     },
     {
@@ -2374,7 +2391,7 @@
       "source_series": "ดัชนีราคารถยนต์นั่งมือสอง",
       "value": 100.19,
       "chg_prev_pct": -1.49,
-      "chg_yoy_pct": -4.71
+      "chg_yoy_pct": -4.72
     },
     {
       "date": "2018-09",
@@ -2425,7 +2442,7 @@
       "source_series": "ดัชนีราคารถยนต์นั่งมือสอง",
       "value": 94.78,
       "chg_prev_pct": -2.28,
-      "chg_yoy_pct": -0.66
+      "chg_yoy_pct": -0.67
     },
     {
       "date": "2018-12",
@@ -2527,7 +2544,7 @@
       "source_series": "ดัชนีราคารถยนต์นั่งมือสอง",
       "value": 103.69,
       "chg_prev_pct": -1.61,
-      "chg_yoy_pct": -4.87
+      "chg_yoy_pct": -4.88
     },
     {
       "date": "2019-06",
@@ -2544,7 +2561,7 @@
       "source_series": "ดัชนีราคารถยนต์นั่งมือสอง",
       "value": 100.7,
       "chg_prev_pct": -2.88,
-      "chg_yoy_pct": -5.18
+      "chg_yoy_pct": -5.16
     },
     {
       "date": "2019-07",
@@ -3698,9 +3715,9 @@
       "category": "passenger",
       "category_th": "รถยนต์นั่งมือสอง",
       "source_series": "ดัชนีราคารถยนต์นั่งมือสอง",
-      "value": 97.89,
-      "chg_prev_pct": 3.42,
-      "chg_yoy_pct": 1.46
+      "value": 97.88,
+      "chg_prev_pct": 3.41,
+      "chg_yoy_pct": 1.45
     },
     {
       "date": "2025-03",
@@ -3716,7 +3733,7 @@
       "category_th": "รถยนต์นั่งมือสอง",
       "source_series": "ดัชนีราคารถยนต์นั่งมือสอง",
       "value": 100.86,
-      "chg_prev_pct": 3.03,
+      "chg_prev_pct": 3.04,
       "chg_yoy_pct": 7.49
     },
     {
@@ -3766,9 +3783,9 @@
       "category": "passenger",
       "category_th": "รถยนต์นั่งมือสอง",
       "source_series": "ดัชนีราคารถยนต์นั่งมือสอง",
-      "value": 94.25,
-      "chg_prev_pct": -2.13,
-      "chg_yoy_pct": 3.33
+      "value": 94.24,
+      "chg_prev_pct": -2.14,
+      "chg_yoy_pct": 3.32
     },
     {
       "date": "2025-07",
@@ -3784,7 +3801,7 @@
       "category_th": "รถยนต์นั่งมือสอง",
       "source_series": "ดัชนีราคารถยนต์นั่งมือสอง",
       "value": 92.81,
-      "chg_prev_pct": -1.53,
+      "chg_prev_pct": -1.52,
       "chg_yoy_pct": 6.14
     },
     {
@@ -3904,7 +3921,7 @@
       "source_series": "ดัชนีราคารถยนต์นั่งมือสอง",
       "value": 100.01,
       "chg_prev_pct": 2.01,
-      "chg_yoy_pct": 2.17
+      "chg_yoy_pct": 2.18
     },
     {
       "date": "2026-03",
@@ -3972,7 +3989,7 @@
       "source_series": "ดัชนีราคารถยนต์นั่งมือสอง",
       "value": 87.56,
       "chg_prev_pct": -2.48,
-      "chg_yoy_pct": -7.1
+      "chg_yoy_pct": -7.09
     },
     {
       "date": "2026-07",
@@ -4024,6 +4041,23 @@
       "value": 86.81,
       "chg_prev_pct": -0.7,
       "chg_yoy_pct": 0.31
+    },
+    {
+      "date": "2026-10",
+      "year_ce": 2026,
+      "year_be": 2569,
+      "month": 10,
+      "month_th": "ต.ค.",
+      "period_index": 10,
+      "period_label": "ต.ค. 2569",
+      "period_display": "ต.ค. 2569",
+      "provisional": false,
+      "category": "passenger",
+      "category_th": "รถยนต์นั่งมือสอง",
+      "source_series": "ดัชนีราคารถยนต์นั่งมือสอง",
+      "value": 82.03,
+      "chg_prev_pct": -5.51,
+      "chg_yoy_pct": -5.87
     },
     {
       "date": "2017-01",
@@ -6013,6 +6047,23 @@
       "value": 79.67,
       "chg_prev_pct": -3.79,
       "chg_yoy_pct": 3.09
+    },
+    {
+      "date": "2026-10",
+      "year_ce": 2026,
+      "year_be": 2569,
+      "month": 10,
+      "month_th": "ต.ค.",
+      "period_index": 10,
+      "period_label": "ต.ค. 2569",
+      "period_display": "ต.ค. 2569",
+      "provisional": false,
+      "category": "truck",
+      "category_th": "รถยนต์บรรทุกมือสอง",
+      "source_series": "ดัชนีราคารถยนต์บรรทุกมือสอง",
+      "value": 80.2,
+      "chg_prev_pct": 0.67,
+      "chg_yoy_pct": 3.75
     }
   ],
   "quarterly": [
@@ -6076,7 +6127,7 @@
       "period_index": 4,
       "period_label": "Q4",
       "period_display": "Q4 2560",
-      "value": 95.24,
+      "value": 95.2433,
       "month_count": 3,
       "complete": true,
       "months": "10,11,12",
@@ -6098,7 +6149,7 @@
       "complete": true,
       "months": "01,02,03",
       "provisional": false,
-      "chg_prev_pct": 13.62,
+      "chg_prev_pct": 13.61,
       "chg_yoy_pct": 3.91
     },
     {
@@ -6110,7 +6161,7 @@
       "period_index": 2,
       "period_label": "Q2",
       "period_display": "Q2 2561",
-      "value": 106.21,
+      "value": 106.2067,
       "month_count": 3,
       "complete": true,
       "months": "04,05,06",
@@ -6195,13 +6246,13 @@
       "period_index": 3,
       "period_label": "Q3",
       "period_display": "Q3 2562",
-      "value": 94.23,
+      "value": 94.2333,
       "month_count": 3,
       "complete": true,
       "months": "07,08,09",
       "provisional": false,
-      "chg_prev_pct": -5.76,
-      "chg_yoy_pct": -3.15
+      "chg_prev_pct": -5.75,
+      "chg_yoy_pct": -3.14
     },
     {
       "category": "overall",
@@ -6269,7 +6320,7 @@
       "months": "07,08,09",
       "provisional": false,
       "chg_prev_pct": 15.81,
-      "chg_yoy_pct": 4.67
+      "chg_yoy_pct": 4.66
     },
     {
       "category": "overall",
@@ -6535,13 +6586,13 @@
       "period_index": 3,
       "period_label": "Q3",
       "period_display": "Q3 2567",
-      "value": 75.2533,
+      "value": 75.2467,
       "month_count": 3,
       "complete": true,
       "months": "07,08,09",
       "provisional": false,
-      "chg_prev_pct": -8.23,
-      "chg_yoy_pct": -13.91
+      "chg_prev_pct": -8.24,
+      "chg_yoy_pct": -13.92
     },
     {
       "category": "overall",
@@ -6557,7 +6608,7 @@
       "complete": true,
       "months": "10,11,12",
       "provisional": false,
-      "chg_prev_pct": -1.44,
+      "chg_prev_pct": -1.43,
       "chg_yoy_pct": 0.27
     },
     {
@@ -6569,13 +6620,13 @@
       "period_index": 1,
       "period_label": "Q1",
       "period_display": "Q1 2568",
-      "value": 86.8,
+      "value": 86.8033,
       "month_count": 3,
       "complete": true,
       "months": "01,02,03",
       "provisional": false,
       "chg_prev_pct": 17.03,
-      "chg_yoy_pct": 5.81
+      "chg_yoy_pct": 5.82
     },
     {
       "category": "overall",
@@ -6586,12 +6637,12 @@
       "period_index": 2,
       "period_label": "Q2",
       "period_display": "Q2 2568",
-      "value": 85.94,
+      "value": 85.9367,
       "month_count": 3,
       "complete": true,
       "months": "04,05,06",
       "provisional": false,
-      "chg_prev_pct": -0.99,
+      "chg_prev_pct": -1.0,
       "chg_yoy_pct": 4.8
     },
     {
@@ -6608,8 +6659,8 @@
       "complete": true,
       "months": "07,08,09",
       "provisional": false,
-      "chg_prev_pct": -4.84,
-      "chg_yoy_pct": 8.68
+      "chg_prev_pct": -4.83,
+      "chg_yoy_pct": 8.69
     },
     {
       "category": "overall",
@@ -6680,6 +6731,23 @@
       "chg_yoy_pct": 2.01
     },
     {
+      "category": "overall",
+      "category_th": "ดัชนีรวม",
+      "year_ce": 2026,
+      "year_be": 2569,
+      "quarter": 4,
+      "period_index": 4,
+      "period_label": "Q4",
+      "period_display": "Q4 2569",
+      "value": 80.82,
+      "month_count": 1,
+      "complete": false,
+      "months": "10",
+      "provisional": false,
+      "chg_prev_pct": null,
+      "chg_yoy_pct": null
+    },
+    {
       "category": "passenger",
       "category_th": "รถยนต์นั่งมือสอง",
       "year_ce": 2017,
@@ -6688,7 +6756,7 @@
       "period_index": 1,
       "period_label": "Q1",
       "period_display": "Q1 2560",
-      "value": 104.9633,
+      "value": 104.9667,
       "month_count": 3,
       "complete": true,
       "months": "01,02,03",
@@ -6705,7 +6773,7 @@
       "period_index": 2,
       "period_label": "Q2",
       "period_display": "Q2 2560",
-      "value": 107.7267,
+      "value": 107.73,
       "month_count": 3,
       "complete": true,
       "months": "04,05,06",
@@ -6722,7 +6790,7 @@
       "period_index": 3,
       "period_label": "Q3",
       "period_display": "Q3 2560",
-      "value": 102.59,
+      "value": 102.5933,
       "month_count": 3,
       "complete": true,
       "months": "07,08,09",
@@ -6739,7 +6807,7 @@
       "period_index": 4,
       "period_label": "Q4",
       "period_display": "Q4 2560",
-      "value": 96.8267,
+      "value": 96.83,
       "month_count": 3,
       "complete": true,
       "months": "10,11,12",
@@ -6762,7 +6830,7 @@
       "months": "01,02,03",
       "provisional": false,
       "chg_prev_pct": 14.87,
-      "chg_yoy_pct": 5.97
+      "chg_yoy_pct": 5.96
     },
     {
       "category": "passenger",
@@ -6773,13 +6841,13 @@
       "period_index": 2,
       "period_label": "Q2",
       "period_display": "Q2 2561",
-      "value": 108.1667,
+      "value": 108.1633,
       "month_count": 3,
       "complete": true,
       "months": "04,05,06",
       "provisional": false,
       "chg_prev_pct": -2.75,
-      "chg_yoy_pct": 0.41
+      "chg_yoy_pct": 0.4
     },
     {
       "category": "passenger",
@@ -6796,7 +6864,7 @@
       "months": "07,08,09",
       "provisional": false,
       "chg_prev_pct": -6.89,
-      "chg_yoy_pct": -1.83
+      "chg_yoy_pct": -1.84
     },
     {
       "category": "passenger",
@@ -6847,7 +6915,7 @@
       "months": "04,05,06",
       "provisional": false,
       "chg_prev_pct": -1.17,
-      "chg_yoy_pct": -4.54
+      "chg_yoy_pct": -4.53
     },
     {
       "category": "passenger",
@@ -7232,13 +7300,13 @@
       "period_index": 1,
       "period_label": "Q1",
       "period_display": "Q1 2568",
-      "value": 97.8,
+      "value": 97.7967,
       "month_count": 3,
       "complete": true,
       "months": "01,02,03",
       "provisional": false,
       "chg_prev_pct": 15.68,
-      "chg_yoy_pct": 4.42
+      "chg_yoy_pct": 4.41
     },
     {
       "category": "passenger",
@@ -7249,7 +7317,7 @@
       "period_index": 2,
       "period_label": "Q2",
       "period_display": "Q2 2568",
-      "value": 95.3967,
+      "value": 95.3933,
       "month_count": 3,
       "complete": true,
       "months": "04,05,06",
@@ -7341,6 +7409,23 @@
       "provisional": false,
       "chg_prev_pct": -4.65,
       "chg_yoy_pct": -3.78
+    },
+    {
+      "category": "passenger",
+      "category_th": "รถยนต์นั่งมือสอง",
+      "year_ce": 2026,
+      "year_be": 2569,
+      "quarter": 4,
+      "period_index": 4,
+      "period_label": "Q4",
+      "period_display": "Q4 2569",
+      "value": 82.03,
+      "month_count": 1,
+      "complete": false,
+      "months": "10",
+      "provisional": false,
+      "chg_prev_pct": null,
+      "chg_yoy_pct": null
     },
     {
       "category": "truck",
@@ -8004,6 +8089,23 @@
       "provisional": false,
       "chg_prev_pct": -5.23,
       "chg_yoy_pct": 5.9
+    },
+    {
+      "category": "truck",
+      "category_th": "รถยนต์บรรทุกมือสอง",
+      "year_ce": 2026,
+      "year_be": 2569,
+      "quarter": 4,
+      "period_index": 4,
+      "period_label": "Q4",
+      "period_display": "Q4 2569",
+      "value": 80.2,
+      "month_count": 1,
+      "complete": false,
+      "months": "10",
+      "provisional": false,
+      "chg_prev_pct": null,
+      "chg_yoy_pct": null
     }
   ],
   "yearly": [
@@ -8015,7 +8117,7 @@
       "period_index": 2560,
       "period_label": "2560",
       "period_display": "2560",
-      "value": 100.6925,
+      "value": 100.6933,
       "month_count": 12,
       "complete": true,
       "months": "01,02,03,04,05,06,07,08,09,10,11,12",
@@ -8031,7 +8133,7 @@
       "period_index": 2561,
       "period_label": "2561",
       "period_display": "2561",
-      "value": 100.9425,
+      "value": 100.9417,
       "month_count": 12,
       "complete": true,
       "months": "01,02,03,04,05,06,07,08,09,10,11,12",
@@ -8047,13 +8149,13 @@
       "period_index": 2562,
       "period_label": "2562",
       "period_display": "2562",
-      "value": 95.9,
+      "value": 95.9008,
       "month_count": 12,
       "complete": true,
       "months": "01,02,03,04,05,06,07,08,09,10,11,12",
       "provisional": false,
-      "chg_prev_pct": -5.0,
-      "chg_yoy_pct": -5.0
+      "chg_prev_pct": -4.99,
+      "chg_yoy_pct": -4.99
     },
     {
       "category": "overall",
@@ -8127,7 +8229,7 @@
       "period_index": 2567,
       "period_label": "2567",
       "period_display": "2567",
-      "value": 78.3642,
+      "value": 78.3625,
       "month_count": 12,
       "complete": true,
       "months": "01,02,03,04,05,06,07,08,09,10,11,12",
@@ -8159,13 +8261,13 @@
       "period_index": 2569,
       "period_label": "2569",
       "period_display": "2569",
-      "value": 87.9944,
-      "month_count": 9,
+      "value": 87.277,
+      "month_count": 10,
       "complete": false,
-      "months": "01,02,03,04,05,06,07,08,09",
+      "months": "01,02,03,04,05,06,07,08,09,10",
       "provisional": false,
-      "chg_prev_pct": 3.72,
-      "chg_yoy_pct": 3.72
+      "chg_prev_pct": 3.35,
+      "chg_yoy_pct": 3.35
     },
     {
       "category": "passenger",
@@ -8175,7 +8277,7 @@
       "period_index": 2560,
       "period_label": "2560",
       "period_display": "2560",
-      "value": 103.0267,
+      "value": 103.03,
       "month_count": 12,
       "complete": true,
       "months": "01,02,03,04,05,06,07,08,09,10,11,12",
@@ -8191,13 +8293,13 @@
       "period_index": 2561,
       "period_label": "2561",
       "period_display": "2561",
-      "value": 103.7458,
+      "value": 103.745,
       "month_count": 12,
       "complete": true,
       "months": "01,02,03,04,05,06,07,08,09,10,11,12",
       "provisional": false,
-      "chg_prev_pct": 0.7,
-      "chg_yoy_pct": 0.7
+      "chg_prev_pct": 0.69,
+      "chg_yoy_pct": 0.69
     },
     {
       "category": "passenger",
@@ -8303,13 +8405,13 @@
       "period_index": 2568,
       "period_label": "2568",
       "period_display": "2568",
-      "value": 92.4242,
+      "value": 92.4225,
       "month_count": 12,
       "complete": true,
       "months": "01,02,03,04,05,06,07,08,09,10,11,12",
       "provisional": false,
-      "chg_prev_pct": 4.05,
-      "chg_yoy_pct": 4.05
+      "chg_prev_pct": 4.04,
+      "chg_yoy_pct": 4.04
     },
     {
       "category": "passenger",
@@ -8319,13 +8421,13 @@
       "period_index": 2569,
       "period_label": "2569",
       "period_display": "2569",
-      "value": 92.5344,
-      "month_count": 9,
+      "value": 91.484,
+      "month_count": 10,
       "complete": false,
-      "months": "01,02,03,04,05,06,07,08,09",
+      "months": "01,02,03,04,05,06,07,08,09,10",
       "provisional": false,
-      "chg_prev_pct": -2.03,
-      "chg_yoy_pct": -2.03
+      "chg_prev_pct": -2.39,
+      "chg_yoy_pct": -2.39
     },
     {
       "category": "truck",
@@ -8479,13 +8581,13 @@
       "period_index": 2569,
       "period_label": "2569",
       "period_display": "2569",
-      "value": 85.4267,
-      "month_count": 9,
+      "value": 84.904,
+      "month_count": 10,
       "complete": false,
-      "months": "01,02,03,04,05,06,07,08,09",
+      "months": "01,02,03,04,05,06,07,08,09,10",
       "provisional": false,
-      "chg_prev_pct": 7.56,
-      "chg_yoy_pct": 7.56
+      "chg_prev_pct": 7.19,
+      "chg_yoy_pct": 7.19
     }
   ]
 }
